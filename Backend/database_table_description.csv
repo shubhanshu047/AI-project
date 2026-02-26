@@ -1,0 +1,5 @@
+Table,Description
+departments,"Academic departments data: dept_id (primary key), dept_name (name of department), building (location), budget (annual funding). Use this for department-specific queries."
+students,"Student personal records: student_id (primary key), first_name, last_name, email, enrollment_date(varchar), dept_id (foreign key linking to departments). Use for student details or finding students by department."
+courses,"Available academic subjects: course_id (primary key), course_title, credits, dept_id (foreign key linking to departments). Use for course lists or finding which department offers a course."
+enrollments,"Junction table linking students to courses: enrollment_id (primary key), student_id (foreign key linking to students), course_id (foreign key linking to courses), grade (letter grade), semester. Essential for queries about which courses a student takes or grade reports."

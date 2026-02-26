@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langchain-community
+pymysql
+chromadb
+pandas
+python-dotenv
